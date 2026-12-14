@@ -17,14 +17,10 @@ After printing our blade, we evaluated it in Cornell's Upson Hall wind tunnel. T
 Since my strenths within group projects is design and organization, I kept tabs and notes on more clerical projects within the group. I designed lab reports, assigned roled to my group mates, and organized timing to work together on projects. I also felt it was beneficial for me to continously ask questions on what my group mates were working on so that there was a check and balances system within specific roels that each group member worked on.
 
 ## Figures
-<h2>Figures</h2>
-<div style="display: flex; gap: 16px; justify-content: space-between; align-items: flex-start; flex-wrap: wrap;">
-  <figure style="flex: 1; min-width: 240px; margin: 0;">
-    <img src="{{ '/assets/images/bladecad.jpeg' | relative_url }}" alt="CAD model of NACA 4412 blade" style="width: 100%; height: auto; border-radius: 6px;">
-    <figcaption style="font-size: 0.9em; color: #555; margin-top: 6px;">Figure 1: Lofted NACA 4412 CAD model with root attachment block.</figcaption>
-  </figure>
-  <figure style="flex: 1; min-width: 240px; margin: 0;">
-    <img src="{{ '/assets/images/runawaywind.png' | relative_url }}" alt="Measured power curves" style="width: 100%; height: auto; border-radius: 6px;">
-    <figcaption style="font-size: 0.9em; color: #555; margin-top: 6px;">Figure 2: Measured shaft power curves at 4 m/s and 5 m/s.</figcaption>
-  </figure>
-</div>
+## Figures
+
+![CAD model of NACA 4412 blade](/fa25-portfolio-eir5-git/assets/images/bladecad.jpeg)
+*Figure 1: Lofted NACA 4412 CAD model with root attachment block.*
+
+![Runaway speed vs wind speed](/fa25-portfolio-eir5-git/assets/images/runawaywind.png)
+*Figure 2: Predicted vs. measured runaway speed showing the 6 m/s overspeed failure above 3,000 RPM.*
