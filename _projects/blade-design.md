@@ -16,7 +16,7 @@ After printing our blade, we evaluated it in Cornell's Upson Hall wind tunnel. T
 ## My Contributions to the Project
 Since my strenths within group projects is design and organization, I kept tabs and notes on more clerical projects within the group. I designed lab reports, assigned roled to my group mates, and organized timing to work together on projects. I also felt it was beneficial for me to continously ask questions on what my group mates were working on so that there was a check and balances system within specific roels that each group member worked on.
 
-## Figures
+
 ## Figures
 
 ![CAD model of NACA 4412 blade](/fa25-portfolio-eir5-git/assets/images/bladecad.jpeg)
